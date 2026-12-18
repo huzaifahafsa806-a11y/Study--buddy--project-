@@ -1,27 +1,27 @@
+# 📚 Study Buddy - AI Study Helper (Project 9)
 
-# 📚 Study Buddy - AI Study Helper
-
-Study Buddy ek smart study app hai jo lambi PDF ya Text ko parh kar usko aasan bana deta hai.
+Study Buddy ek AI app hai jo PDF ya Text ko parh kar uska Summary, Flashcards, Quiz aur Q&A bana deta hai.
 
 ## ✨ Features
 
-- **📄 PDF / Text Upload:** Koi bhi PDF ya Text upload karo
-- **📝 Smart Summary:** Lambi file ka chota aur aasan summary
-- **🃏 Flashcards:** Yaad karne ke liye important Flashcards
-- **❓ Quiz (MCQs):** 4 options wala Quiz, khud ko test karne ke liye
-- **💬 Q&A:** Apni file se related sawal pucho
+- **📄 PDF Upload:** Koi bhi PDF upload karo
+- **📝 Text Paste:** Ya text direct paste karo
+- **🧠 Summary:** Lambi file ka chota aur easy summary
+- **🃏 Flashcards:** 10 Flashcards yaad karne ke liye
+- **❓ Quiz:** 5 MCQs apne notes se
+- **💬 Q&A Mode:** Apni file se koi bhi sawal pucho
 
 ## 🛠️ Technologies Used
 
 - **Language:** Python
-- **Framework:** Streamlit
-- **Library:** PyMuPDF - PDF se text nikalne ke liye
+- **Interface:** Gradio
+- **PDF Reader:** PyMuPDF (fitz)
+- **AI Model:** Google Gemini 3.5 Flash Lite
 - **Platform:** GitHub
 
 ## 🚀 How To Run
 
-1. Is repo ko download / clone karo
-2. Ye command chalao:
+1. Repo clone karo
+2. Libraries install karo:
    ```bash
-   pip install streamlit pymupdf
-   streamlit run app.py
+   pip install gradio pymupdf google-genai
